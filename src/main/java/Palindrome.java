@@ -11,7 +11,24 @@ public class Palindrome {
      * @param str A String.
      * @return true if str is a palindrome, false otherwise.
      */
-    public boolean pal(String str){
-        return false;
+    public boolean pal(String str)
+    {
+        String reverse_word = str;
+        //reverse the word
+        
+        int left = 0;
+        int right = str.length() - 1;
+
+        while(left < right)
+        {
+            if(reverse_word.charAt(left) != reverse_word.charAt(right))
+            {
+                return false;
+            }
+            left++;
+            right--;
+        }
+
+        return true;
     }
 }
